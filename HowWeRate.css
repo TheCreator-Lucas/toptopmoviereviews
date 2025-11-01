@@ -1,0 +1,8 @@
+body{
+    background-color: rgb(231, 229, 229)
+}
+.HeaderHow{
+    border-bottom: 3px solid black;
+    border-top: 3px solid black;
+    display: inline-block;
+}
